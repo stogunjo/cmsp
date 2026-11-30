@@ -403,6 +403,19 @@
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.21203/RS.3.RS-11214574/V1
+  title: Comparative Evaluation of GPT-4o-mini and Llama-3.1-8B for Extracting Climate
+    Hazard Impacts from Nigerian News Corpus
+  authors:
+  - Modupe Roseline Agunbiade
+  - Itunu Deborah Ijila
+  - Samuel Toluwalope Ogunjo
+  publisher: Springer Science and Business Media LLC
+  date: '2026-10-01'
+  link: https://doi.org/hct66w
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1007/978-981-95-1121-1_25
   title: Deep Learning Prediction of Inter-storm Parameters Using Transformer Convolution
     Network
@@ -414,6 +427,54 @@
   publisher: Springer Proceedings in Physics
   date: '2025-10-01'
   link: https://doi.org/g95wqp
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ASR.2026.07.035
+  title: Information theory and multifractal analysis of global foF2 during low and
+    high solar activity
+  authors:
+  - Samuel Ogunjo
+  - Aderonke Akerele
+  - Babatunde Rabiu
+  - Ibiyinka Fuwape
+  publisher: Advances in Space Research
+  date: '2026-09-01'
+  link: https://doi.org/hct66x
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/S12982-026-01550-9
+  title: Quantifying the climatic influence on Lassa fever incidences in six high-risk
+    Nigerian states using multilinear regression and generalized additive models
+  authors:
+  - Ibiyinka Fuwape
+  - Samuel Ogunjo
+  - Funmilayo Erinfolami
+  - Olugbenga Osunmakinwa
+  - Opeyemi Ajanaku
+  - Aderonke Akerele
+  - Adetoun Akinlami
+  - Joshua Akinsusi
+  - Josephine Olayinka-Olagunju
+  - Olayinka Asubiaro
+  publisher: Discover Public Health
+  date: '2026-03-01'
+  link: https://doi.org/hct66z
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S11600-026-02072-3
+  title: Spatio-temporal analysis of complexity and multifractal structures in dew
+    point temperature over Nigeria
+  authors:
+  - Ibiyinka Fuwape
+  - Joshua Akinsusi
+  - Adedayo Adelakun
+  - Samuel Ogunjo
+  publisher: Acta Geophysica
+  date: '2026-11-09'
+  link: https://doi.org/hct662
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
@@ -1533,6 +1594,15 @@
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
+- id: wosuid:WOS:000632276400156
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:WOS:000632276400156
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1007/s42452-019-1599-5
   title: Chaos suppression in fractional order systems using state-dependent noise
   authors:
@@ -1567,6 +1637,30 @@
   publisher: International Journal of Dynamics and Control
   date: '2018-04-04'
   link: https://doi.org/g8n832
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-3-030-01440-7_54
+  title: Assessing the Impact of Vegetation Cover on Total Column Ozone Over West
+    Africa
+  authors:
+  - Samuel Ogunjo
+  - Ibiyinka Fuwape
+  - Babatunde Rabiu
+  - Sunday Oluyamo
+  - Eunice Owoola
+  publisher: Advances in Science, Technology &amp; Innovation
+  date: '2018-12-30'
+  link: https://doi.org/g8n838
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:PPRN:48292157
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:PPRN:48292157
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
@@ -1674,18 +1768,12 @@
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1007/978-3-030-01440-7_54
-  title: Assessing the Impact of Vegetation Cover on Total Column Ozone Over West
-    Africa
-  authors:
-  - Samuel Ogunjo
-  - Ibiyinka Fuwape
-  - Babatunde Rabiu
-  - Sunday Oluyamo
-  - Eunice Owoola
-  publisher: Advances in Science, Technology &amp; Innovation
-  date: '2018-12-30'
-  link: https://doi.org/g8n838
+- id: wosuid:PPRN:50250832
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:PPRN:50250832
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
@@ -1711,6 +1799,15 @@
   publisher: arXiv
   date: '2018-01-01'
   link: https://doi.org/hbb8np
+  orcid: 0000-0002-6986-1939
+  plugin: orcid.py
+  file: orcid.yaml
+- id: wosuid:PPRN:48288771
+  title: Web of Science
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://www.webofscience.com/wos/woscc/full-record/WOS:PPRN:48288771
   orcid: 0000-0002-6986-1939
   plugin: orcid.py
   file: orcid.yaml
